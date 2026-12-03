@@ -752,59 +752,9 @@ He said, ‘It’s all right, my friend. Those days are gone. There’s no Junai
 
 But Sarkar recited a prayer and blew over me. After that, the voice fell silent. I never heard it again.
 
-Come forward, Abdullah!
+Come forward, 
 
-Gohar Shahi Marhaba! Gohar Shahi Marhaba!
-
-Because Sarkar stated that those belonging to Sanatan Dharma are experts in purifying the nafs—even more expert in certain groups than Muslims—we wanted to explore this.
-
-This teaching exists in the Vedas, in the Upanishads, and ultimately forms the core of the Shrimad Bhagavad Gita. But people don't understand it! I didn't understand it either.
-
-But when I came to your lotus feet and understood the immense importance of the spiritual heart, the qalb, every single secret taught in the Bhagavad Gita opened up for me!
-
-The sadhus and sannyasis are trying to do it through the mind, the mann, but it has to be done through the heart, the dil, and power must be infused into the heart first!
-
-In the Bhagavad Gita, Krishna says to Arjuna, 'Leave all dharmas behind and come solely to My feet.' What does 'leave all dharmas' mean? It means: whatever methods you are currently employing to attain God, abandon all those external rituals and processes, and come solely to My feet!
-
-At that moment, Arjuna should have asked, 'You are standing right here in front of me as a physical human being—how will you enter my heart to help me?' But Arjuna didn't ask that! Because Krishna hadn't yet unlocked the ultimate secret of the Divine Name.
-
-Krishna knew that my supreme master, Al-Riaz Gohar Shahi, the Kalki Avatar, would eventually come and reveal the true power of the Divine Name and zikr!
-
-Because Arjuna didn't ask, Krishna kept that veil.
-
-Today, what are the sadhus and sannyasis doing? They go to the Kumbh Mela to take a bath in the physical Ganges, thinking they will attain moksha, liberation, union with God.
-
-But Krishna Bhagwan was actually pointing to something else: the true spiritual Ganges is the living Murshid, the Satguru! The flowing Ganges of divine grace is right here—you have to surrender your entire ego and drown yourself inside this discourse, these teachings!
-
-Instead, people go to the physical river for a ritual bath. They didn't understand the method, so they got lost in external rituals.
-
-Krishna said, 'Come to My feet and do My smaran, remembrance.' But what did the sadhus and sannyasis understand? They thought one must adopt a Satguru and do smaran mentally. They started meditating entirely through the mind.
-
-In reality, the mind must be planted inside the heart, and when you perform smaran inside the heart, divine illumination ignites with every heartbeat!
-
-That secret was lost, which is why followers of Sanatan Dharma today receive no real spiritual grace through ordinary sadhus.
-
-I used to do it too! Even after becoming a Swami Ji, my guru told me, 'Sit in meditation during the ambrosial hours, the Amrit Vela, in the morning, and gaze into the light; you will see flashes of light and hear sounds.' I saw lights in meditation, yes…
-
-But when I came to your lotus feet, O my beloved Younus Al-Gohar, all these cosmic secrets finally unlocked!
-
-Now I know: you don't need to sit in Padmasana posture in a Himalayan cave during Amrit Vela. You just need to sit at the lotus feet of the Satguru—at the feet of my beloved Younus Al-Gohar! If you are far away, sit in the live Mehfil. If you can come in person, sit right there in his physical presence!
-
-Focus your attention entirely on his words—that is your supreme meditation. Through that meditation, your tazkiya e nafs happens automatically, the divine grace he pours enters your heart, your soul becomes radiant and powerful, and you undergo Zam!
-
-Sarkar has given a 100% guarantee of taking us into his divine realm, Riaz ul Jannah.
-
-In Sanatan Dharma, people observe upvas, fasting, during Navratri or the holy month of Shravan. They fast for nine days or a whole month.
-
-In Sanatan Dharma, during upvas, some people only drink water, some eat fruit once a day, avoiding grains so the body stays light and meditation deepens.
-
-Guru Ji, regarding tazkiya e nafs—Sarkar stated that in Sanatan Dharma, the Satgurus are even more expert in purifying the nafs than Muslim ascetics. How do they do it?
-
-One point that slipped my mind earlier: the nafs is created from fire, nar. That is why in Sanatan Dharma, certain ascetic orders—like the Aghoris and advanced Swami Jis—light a dhuna, a sacred fire pit, in their ashrams.
-
-They sit before the sacred fire for hours, chanting mantras and maintaining deep concentration.
-
-That external fire and external rosary—once I came to your lotus feet, we realised: do the mala of the heart, do zikr in the heart, and let the fire burn inside! The external fire was merely an outer symbol.
+AUDIENCE COMMENTS:
 
 Q: When Allah tests people, he does so in different ways, through their lives or their wealth.
 
